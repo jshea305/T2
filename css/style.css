@@ -623,6 +623,32 @@ header h2, .page-header h2 {
         max-width: 320px;
     }
 }
+.testimonial-card {
+    margin-bottom: 28px;
+}
+
+.testimonial-stars {
+    color: #f5b301;
+    font-size: 1.15rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.testimonial-quote {
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.testimonial-author {
+    font-family: 'Playfair Display', serif;
+    display: block;
+    color: var(--text-main, #2d2a26);
+}
+
+.testimonial-meta {
+    color: var(--text-muted, #6e6a65);
+    font-size: 1.05rem;
+}
   
 
 
